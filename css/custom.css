@@ -6285,17 +6285,16 @@ textarea.reveal-bottom {
  ================================*/
 
 
-
-
 /*  OVERLAY */
 #easter-overlay {
   position: fixed;
   inset: 0;
   backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, .35);
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 15px;
+  padding: 12px;
   z-index: 99999;
 
   opacity: 0;
@@ -6308,16 +6307,16 @@ textarea.reveal-bottom {
   visibility: visible;
 }
 
-/* ================= CARD ================= */
+/* ================= CARD (20% SMALLER) ================= */
 .ep-card {
   width: 100%;
-  max-width: 630px;
-  height: fit-content;
-  border-radius: 15px;
+  max-width: 500px;
+  border-radius: 14px;
   overflow: hidden;
-  box-shadow: 0 30px 80px rgba(0, 0, 0, .45);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, .35);
+  background-color: black;
 
-  transform: translateY(60px);
+  transform: translateY(50px);
   opacity: 0;
   transition: all .55s cubic-bezier(.22, 1, .36, 1);
 }
@@ -6329,20 +6328,22 @@ textarea.reveal-bottom {
 
 /* ================= HERO ================= */
 .ep-hero {
-  background: #10551F;
-  padding: 30px 25px;
+  background: linear-gradient(135deg,
+      #10551F 10%,
+      #5c8620 50%,
+      #ef3232ce 100%);
+  padding: 24px 20px;
+  /* reduced */
   text-align: center;
   position: relative;
   overflow: hidden;
   color: #F2F3EB;
 }
 
-
 /* FLOATING CROSS */
 .ep-cross {
-  font-size: 52px;
-  font-size: clamp(40px, 5vw, 52px);
-  margin-bottom: 8px;
+  font-size: clamp(34px, 4vw, 46px);
+  margin-bottom: 6px;
   animation: floatCross 3s ease-in-out infinite;
 }
 
@@ -6354,62 +6355,64 @@ textarea.reveal-bottom {
   }
 
   50% {
-    transform: translateY(-8px);
+    transform: translateY(-6px);
   }
 }
 
 .ep-hero h1 {
   font-family: 'Bricolage Grotesque', sans-serif;
-  font-size: clamp(1.2rem, 5vw, 2.4rem);
-  margin-bottom: 6px;
+  font-size: clamp(1rem, 4vw, 2rem);
+  margin-bottom: 4px;
   color: #F2F3EB;
 }
 
 .ep-scripture {
   font-style: italic;
-  font-size: .9rem;
+  font-size: .8rem;
   opacity: .95;
 }
 
 /* ================= BODY ================= */
 .ep-body {
   background: #FFFFFF;
-  padding: 30px 25px;
+  padding: 22px 20px;
+  /* reduced */
   text-align: center;
 }
 
 .ep-body h2 {
   font-family: 'Bricolage Grotesque', sans-serif;
-  font-size: clamp(0.8rem, 5vw, 1.8rem);
+  font-size: clamp(0.8rem, 4vw, 1.5rem);
   color: #7BB32B;
+  /* FESTIVE RED */
+  margin-bottom: 8px;
 }
 
 .ep-body p {
-  font-size: 14px;
+  font-size: 13px;
   color: rgb(75, 73, 73);
+  line-height: 1.6;
 }
 
 .ep-body p span {
-  font-size: 14px;
-  color: #7BB32B;
+  color: #EF3232;
   font-weight: 600;
 }
 
-/* BUNNIES */
 .ep-bunny-row {
-  margin-bottom: 15px;
+  margin-bottom: 12px;
 }
 
 .ep-bunny {
-  font-size: 2rem;
-  margin: 0 6px;
+  font-size: 1.7rem;
+  margin: 0 5px;
   display: inline-block;
   animation: bounce .7s ease infinite alternate;
 }
 
 .ep-bunny:nth-child(2) {
   animation-delay: .15s;
-  font-size: 2.4rem;
+  font-size: 2rem;
 }
 
 .ep-bunny:nth-child(3) {
@@ -6422,35 +6425,36 @@ textarea.reveal-bottom {
   }
 
   to {
-    transform: translateY(-14px);
+    transform: translateY(-10px);
   }
 }
 
-/* CTA */
+/* CTA (MAIN FESTIVE ELEMENT) */
 .ep-cta {
   display: inline-block;
-  padding: 14px 32px;
-  border-radius: 15px;
-  background: #10551F;
+  padding: 12px 26px;
+  border-radius: 12px;
+  background: #EF3232;
   color: #fff;
-  font-weight: 700;
+  font-weight: 400;
   text-decoration: none;
-  transition: .25s;
+  transition: .3s ease;
+  box-shadow: 0 6px 15px rgba(239, 50, 50, .35);
 }
 
 .ep-cta:hover {
   transform: translateY(-3px);
-  box-shadow: 0 12px 30px rgba(45, 110, 24, .45);
+  box-shadow: 0 12px 20px rgba(239, 50, 50, .5);
 }
 
 /* EGGS + FLOWERS */
 .ep-eggs {
-  margin-top: 18px;
+  margin-top: 14px;
 }
 
 .ep-egg {
-  font-size: 1.3rem;
-  margin: 0 5px;
+  font-size: 1.1rem;
+  margin: 0 4px;
   display: inline-block;
   animation: wobble 2s ease-in-out infinite;
 }
@@ -6471,23 +6475,23 @@ textarea.reveal-bottom {
 
   0%,
   100% {
-    transform: rotate(-8deg);
+    transform: rotate(-6deg);
   }
 
   50% {
-    transform: rotate(8deg);
+    transform: rotate(6deg);
   }
 }
 
 /* CLOSE BUTTON */
 .ep-close {
   position: absolute;
-  top: 15px;
-  right: 15px;
+  top: 12px;
+  right: 12px;
   background: rgba(255, 255, 255, .3);
   border: none;
-  width: 40px;
-  height: 40px;
+  width: 34px;
+  height: 34px;
   border-radius: 50%;
   color: #fff;
   cursor: pointer;
@@ -6496,24 +6500,35 @@ textarea.reveal-bottom {
 }
 
 .ep-close:hover {
-  background: #ef3232;
+  background: #EF3232;
+  transform: rotate(90deg);
 }
 
+/* Divider (festive accent) */
+.ep-divider {
+  height: 2px;
+  width: 50px;
+  background: #EF3232;
+  margin: 12px auto;
+}
+
+/* Tagline */
 .ep-tagline {
-  margin: 0px;
+  margin: 0;
+  font-size: 12px;
+  color: #888;
 }
 
+/* MOBILE */
 @media(max-width:480px) {
   .ep-hero {
-    padding: 30px 15px 25px;
+    padding: 20px 15px;
   }
 
   .ep-body {
-    padding: 25px 18px;
+    padding: 20px 15px;
   }
 }
-
-
 
 /* ================================
         easter popup 
